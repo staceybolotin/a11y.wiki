@@ -7,7 +7,14 @@ In this wiki, you can find the components that we are using in our projects day-
 
 [Paragraphs](https://github.com/staceybolotin/a11y/wiki/Paragraphs)
 
+Text fields (e.g. search bar)
+
+Text buttons (e.g. button that says click here!) 
+
+Image buttons (e.g. button icon)
+
 ## Compound Widgets (Widgets built from simple building blocks)
+
 
 ## Page Layout
 
