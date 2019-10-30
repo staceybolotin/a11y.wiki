@@ -4,4 +4,5 @@ In this wiki, you can find the components that we are using in our projects day-
 
 ## Small Building Blocks
 [Headings and Labels](https://github.com/staceybolotin/a11y/wiki/Headings-and-Labels)
+
 [Paragraphs](https://github.com/staceybolotin/a11y/wiki/Paragraphs)
