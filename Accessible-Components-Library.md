@@ -14,7 +14,15 @@ Text buttons (e.g. button that says click here!)
 Image buttons (e.g. button icon)
 
 ## Compound Widgets (Widgets built from simple building blocks)
+Droplist
 
+List box 
+
+Checkbox
+
+Radio button
+
+Table
 
 ## Page Layout
 
