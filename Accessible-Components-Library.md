@@ -5,26 +5,37 @@ In this wiki, you can find the components that we are using in our projects day-
 ## Small Building Blocks
 [Headings and Labels](https://github.com/staceybolotin/a11y/wiki/Headings-and-Labels)
 
+Image buttons (e.g. button icon)
+
 [Paragraphs](https://github.com/staceybolotin/a11y/wiki/Paragraphs)
 
 Text fields (e.g. search bar)
 
 Text buttons (e.g. button that says click here!) 
 
-Image buttons (e.g. button icon)
 
 ## Compound Widgets (Widgets built from simple building blocks)
+Carousel
+
+Checkbox
+
 Droplist
 
 List box 
-
-Checkbox
 
 Radio button
 
 Table
 
 ## Page Layout
+Box/card
+
+Frame
 
 ## Navigation
 
+Main menu
+
+Search
+
+Sub-menu
