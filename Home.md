@@ -38,13 +38,13 @@ In this wiki, you can find the components that we are using in our projects day-
 
 [Main navigation](https://github.com/staceybolotin/a11y/wiki/Main-nav)
 
-Read Order
+[Read order](https://github.com/staceybolotin/a11y/wiki/Read-Order)
 
 [Search](https://github.com/staceybolotin/a11y/wiki/Search)
 
 [Sub-navigation](https://github.com/staceybolotin/a11y/wiki/Sub-nav)
 
-Tab order
+[Tab order](https://github.com/staceybolotin/a11y/wiki/Tab-Order)
 
 # General Advice
 ## What to keep in mind during the following stages of creation of a product
