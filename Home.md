@@ -25,17 +25,19 @@ In this wiki, you can find the components that we are using in our projects day-
 
 [Radio Button](https://github.com/staceybolotin/a11y/wiki/Radio-Button)
 
-Table
+[Table](https://github.com/staceybolotin/a11y/wiki/Table)
 
 ## Page Layout
-Box/card
+[Card](https://github.com/staceybolotin/a11y/wiki/Card)
 
-Frame
+[Frame](https://github.com/staceybolotin/a11y/wiki/Frame)
+
+[Landmarks](https://github.com/staceybolotin/a11y/wiki/Landmarks)
 
 ## Navigation
 
-Main menu
+[Main navigation](https://github.com/staceybolotin/a11y/wiki/Main-nav)
 
-Search
+[Search](https://github.com/staceybolotin/a11y/wiki/Search)
 
-Sub-menu
+[Sub-navigation](https://github.com/staceybolotin/a11y/wiki/Sub-nav)
