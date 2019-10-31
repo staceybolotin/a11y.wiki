@@ -49,7 +49,16 @@ In this wiki, you can find the components that we are using in our projects day-
 # General Advice
 ## What to keep in mind during the following stages of creation of a product
 ### Requirements writing stage
+TBD
+
 ### UX
+TBD
+
 ### UI
+TBD
+
 ### Development
+TBD
+
 ### QA
+TBD
