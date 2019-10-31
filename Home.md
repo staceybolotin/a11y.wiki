@@ -30,6 +30,8 @@ In this wiki, you can find the components that we are using in our projects day-
 
 [Table](https://github.com/staceybolotin/a11y/wiki/Table)
 
+[Video Player](https://github.com/staceybolotin/a11y/wiki/Video-Player)
+
 ## Page Layout
 [Card](https://github.com/staceybolotin/a11y/wiki/Card)
 
