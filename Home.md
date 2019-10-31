@@ -38,14 +38,15 @@ In this wiki, you can find the components that we are using in our projects day-
 
 [Main navigation](https://github.com/staceybolotin/a11y/wiki/Main-nav)
 
+Read Order
+
 [Search](https://github.com/staceybolotin/a11y/wiki/Search)
 
 [Sub-navigation](https://github.com/staceybolotin/a11y/wiki/Sub-nav)
 
+Tab order
+
 # General Advice
-## Read Order
-## Tab order
-## How to manually test a product for a11y
 ## What to keep in mind during the following stages of creation of a product
 ### Requirements writing stage
 ### UX
