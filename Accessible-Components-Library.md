@@ -5,7 +5,7 @@ In this wiki, you can find the components that we are using in our projects day-
 ## Small Building Blocks
 [Headings and Labels](https://github.com/staceybolotin/a11y/wiki/Headings-and-Labels)
 
-Image buttons (e.g. button icon)
+[Image Buttons (e.g. button that has both text and image, or image only)](https://github.com/staceybolotin/a11y/wiki/Image-Buttons)
 
 [Paragraphs](https://github.com/staceybolotin/a11y/wiki/Paragraphs)
 
