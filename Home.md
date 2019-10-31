@@ -1,6 +1,6 @@
 # Welcome to the a11y wiki!
 
-In this wiki, you can find the components that we are using in our projects day-to-day and ways to make them accessible. 
+In this wiki, you can find the components that we are using in our projects day-to-day and ways to make them accessible as well as advice and best practices. 
 
 ## Small Building Blocks
 [Headings and Labels](https://github.com/staceybolotin/a11y/wiki/Headings-and-Labels)
@@ -41,3 +41,14 @@ In this wiki, you can find the components that we are using in our projects day-
 [Search](https://github.com/staceybolotin/a11y/wiki/Search)
 
 [Sub-navigation](https://github.com/staceybolotin/a11y/wiki/Sub-nav)
+
+# General Advice
+## Read Order
+## Tab order
+## How to manually test a product for a11y
+## What to keep in mind during the following stages of creation of a product
+### Requirements writing stage
+### UX
+### UI
+### Development
+### QA
