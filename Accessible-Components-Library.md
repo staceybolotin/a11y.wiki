@@ -9,21 +9,21 @@ In this wiki, you can find the components that we are using in our projects day-
 
 [Paragraphs](https://github.com/staceybolotin/a11y/wiki/Paragraphs)
 
-Text fields (e.g. search bar)
+[Text fields (e.g. field where you can enter text)](https://github.com/staceybolotin/a11y/wiki/Text-fields)
 
-Text buttons (e.g. button that says click here!) 
+[Text buttons (e.g. button that has text only!)](https://github.com/staceybolotin/a11y/wiki/Text-buttons) 
 
 
 ## Compound Widgets (Widgets built from simple building blocks)
-Carousel
+[Carousel](https://github.com/staceybolotin/a11y/wiki/Carousel)
 
-Checkbox
+[Checkbox](https://github.com/staceybolotin/a11y/wiki/Checkbox)
 
-Droplist
+[Dropdown](https://github.com/staceybolotin/a11y/wiki/Dropdown)
 
-List box 
+[List Box](https://github.com/staceybolotin/a11y/wiki/List-Box) 
 
-Radio button
+[Radio Button](https://github.com/staceybolotin/a11y/wiki/Radio-Button)
 
 Table
 
