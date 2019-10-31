@@ -11,7 +11,7 @@ TBD
 TBD
 ### Details & Related Links
 TBD
-### A11y Principle - Req. Level - Federal (WCAG) Guideline #
+### A11y Principles - Req. Level - Federal (WCAG) Guidelines
 TBD
 
 ## Team Responsibilities
