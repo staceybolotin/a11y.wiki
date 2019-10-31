@@ -3,6 +3,9 @@
 In this wiki, you can find the components that we are using in our projects day-to-day and ways to make them accessible as well as advice and best practices. 
 
 ## Small Building Blocks
+
+[Anchor tags (internal & external links) ](https://github.com/staceybolotin/a11y/wiki/links) 
+
 [Headings and Labels](https://github.com/staceybolotin/a11y/wiki/Headings-and-Labels)
 
 [Image Buttons (e.g. button that has both text and image, or image only)](https://github.com/staceybolotin/a11y/wiki/Image-Buttons)
