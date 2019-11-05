@@ -26,6 +26,8 @@ In this wiki, you can find the components that we are using in our projects day-
 
 [List Box](https://github.com/staceybolotin/a11y/wiki/List-Box) 
 
+Playlist
+
 [Radio Button](https://github.com/staceybolotin/a11y/wiki/Radio-Button)
 
 [Table](https://github.com/staceybolotin/a11y/wiki/Table)
