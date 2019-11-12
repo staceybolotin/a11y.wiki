@@ -40,7 +40,6 @@ Playlist
 [Frame](https://github.com/staceybolotin/a11y/wiki/Frame)
 
 [Landmarks](https://github.com/staceybolotin/a11y/wiki/Landmarks)
-Skip links
 
 ## Navigation
 
@@ -49,6 +48,8 @@ Skip links
 [Read order](https://github.com/staceybolotin/a11y/wiki/Read-Order)
 
 [Search](https://github.com/staceybolotin/a11y/wiki/Search)
+
+Skip links
 
 [Sub-navigation](https://github.com/staceybolotin/a11y/wiki/Sub-nav)
 
