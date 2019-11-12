@@ -63,6 +63,11 @@ TBD
 ### UX
 TBD
 
+### Content
+TBD
+
+Accommodating voice activated commands
+
 ### UI
 TBD
 
