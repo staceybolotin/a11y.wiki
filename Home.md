@@ -40,6 +40,7 @@ Playlist
 [Frame](https://github.com/staceybolotin/a11y/wiki/Frame)
 
 [Landmarks](https://github.com/staceybolotin/a11y/wiki/Landmarks)
+Skip links
 
 ## Navigation
 
