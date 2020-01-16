@@ -18,6 +18,7 @@ Closed Captions
 
 [Text buttons (e.g. button that has text only!)](https://github.com/staceybolotin/a11y/wiki/Text-buttons) 
 
+Sliders
 
 ## Compound Widgets (Widgets built from simple building blocks)
 [Carousel](https://github.com/staceybolotin/a11y/wiki/Carousel)
