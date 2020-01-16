@@ -14,7 +14,8 @@ The user must be able to:
 
 ## Accessibility Related Actions
 ### Summary
-TBD
+Must be readable by both the user and the screen reader in the appropriate place and order on the page.
+
 ### Details & Related Links
 TBD
 ### A11y Principles - Req. Level - Federal (WCAG) Guidelines
@@ -22,14 +23,21 @@ TBD
 
 ## Team Responsibilities
 ### UX
-TBD
+Element positioning, behaviour, text size, focus order and read order. 
+
 ### Dev
 TBD
+
 ### UI
-TBD
+Button visual design, font, colour (and contrast), font size.
+
 ### QA
-TBD
+1. Test the element for access through mouse and keyboard.
+2. Test the element for viewability using assistive technology and having enough contrast. 
+3. Test the the element is focusable.
+
 ### Content
-TBD
+Button text should adhere to readability level 6-8. Its purpose should be easily understood by the users.
+
 ### Product
 TBD
