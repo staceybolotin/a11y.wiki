@@ -7,6 +7,7 @@ In this wiki, you can find the components that we are using in our projects day-
 [Anchor tags (internal & external links) ](https://github.com/staceybolotin/a11y/wiki/links) 
 
 [Buttons](https://github.com/staceybolotin/a11y/wiki/Text-buttons) 
+
 Closed Captions
 
 [Headings and Labels](https://github.com/staceybolotin/a11y/wiki/Headings-and-Labels)
