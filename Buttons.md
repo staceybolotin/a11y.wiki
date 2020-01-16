@@ -1,7 +1,13 @@
-# Text buttons (e.g. button that has text only!)
+# Buttons
 ## Widget
 ### Description<br>
 Interactive element that on click/press triggers a series of events.
+Buttons can be of a few types:
+1. Text button - button with visible text that describes what it does.
+2. Icon button - the button has an icon and hidden alt text to describe the action that it is supposed to trigger.
+3. Button with both icon and text  -
+4. Toggle button - the button has a toggle switch between several modes. 
+5. Menu button - button that is part of the navigation menu. On click may open submenu or take the user to another page ([more about navigation](https://github.com/staceybolotin/a11y/wiki/Main-nav))
 ### Components
 none
 ### User Interactions
