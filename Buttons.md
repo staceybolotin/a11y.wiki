@@ -5,7 +5,7 @@ Interactive element that on click/press triggers a series of events.
 Buttons can be of a few types:
 1. Text button - button with visible text that describes what it does.
 2. Icon button - the button has an icon and hidden alt text to describe the action that it is supposed to trigger.
-3. Button with both icon and text  -
+3. Button with both icon and text  - this type of button contains visible descriptive text and an icon that doesn't need a hidden description as the visible text should cover its functionality
 4. Toggle button - the button has a toggle switch between several modes. 
 5. Menu button - button that is part of the navigation menu. On click may open submenu or take the user to another page ([more about navigation](https://github.com/staceybolotin/a11y/wiki/Main-nav))
 ### Components
@@ -23,7 +23,8 @@ The user must be able to:
 Must be readable by both the user and the screen reader in the appropriate place and order on the page.
 
 ### Details & Related Links
-TBD
+1. Proper ARIA labeling for buttons: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/button_role
+
 ### A11y Principles - Req. Level - Federal (WCAG) Guidelines
 TBD
 
