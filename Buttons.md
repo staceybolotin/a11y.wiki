@@ -23,7 +23,8 @@ The user must be able to:
 Must be readable by both the user and the screen reader in the appropriate place and order on the page.
 
 ### Details & Related Links
-1. Proper ARIA labeling for buttons: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/button_role
+1. W3C ARIA best practices about buttons - https://www.w3.org/TR/wai-aria-practices/#button
+2. ARIA labeling for buttons: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/button_role
 
 ### A11y Principles - Req. Level - Federal (WCAG) Guidelines
 TBD
