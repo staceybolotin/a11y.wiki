@@ -11,7 +11,7 @@ User should be able to interact with the labels the following way:
 Must be readable by both the user and the screen reader in the appropriate place and order on the page.
 
 ### Details & Related Links
-1) Must fit in the page hierarchy by using appropriate HTML tags (H1, H2, H3, P) in order to be properly placed and read by screen readers ()<br>
+1) Must fit in the page hierarchy by using appropriate HTML tags (H1, H2, H3, P) in order to be properly placed and read by screen readers<br>
 Tools & Tutorials:  https://www.w3.org/WAI/tutorials/page-structure/headings/<br>
 Regulation: https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html
 
